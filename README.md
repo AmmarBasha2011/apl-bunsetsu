@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة bunsetsu للغة APL
 
 مكتبة bunsetsu للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bunsetsu`.
