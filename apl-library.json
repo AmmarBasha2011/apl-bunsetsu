@@ -1,0 +1,20 @@
+{
+  "name": "bunsetsu",
+  "package": "bunsetsu",
+  "version": "1.0.0",
+  "title": "مكتبة bunsetsu للغة APL",
+  "description": "مكتبة bunsetsu للغة APL. كلمات عربية للغة APL تلف حزمة bunsetsu.",
+  "entry": "bunsetsu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bunsetsu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bunsetsu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bunsetsu"
+}
